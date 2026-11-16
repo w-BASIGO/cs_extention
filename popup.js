@@ -15,7 +15,7 @@ function openTab(evt, tabName) {
 
 document.querySelectorAll(".tablinks").forEach(
     function (btn) {
-    btn.addEventListener("click",
+        btn.addEventListener("click",
         function(evt){
         openTab(evt, btn.dataset.tab);
     });
