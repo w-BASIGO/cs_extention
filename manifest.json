@@ -1,0 +1,9 @@
+{
+    "name":"Hello Extention",
+    "description": "Base Level Model",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_popup": "popup.html"
+    }
+}
