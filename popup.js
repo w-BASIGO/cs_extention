@@ -17,9 +17,9 @@ document.querySelectorAll(".tablinks").forEach(
     function (btn) {
         btn.addEventListener("click",
         function(evt){
-        openTab(evt, btn.dataset.tab);
-    });
-
-});
+            openTab(evt, btn.dataset.tab);
+        });
+    };
+);
 document.getElementById("defaultOpen").click();
 
