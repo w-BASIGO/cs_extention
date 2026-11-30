@@ -1,9 +1,12 @@
 {
-    "name":"Hello Extention",
-    "description": "Base Level Model",
-    "version": "1.0",
-    "manifest_version": 3,
-    "action": {
-        "default_popup": "popup.html"
-    }
+  "manifest_version": 3,
+  "name": "IA Word Counter",
+  "version": "1.0",
+  "description": "A Chrome extension that counts the number of words in a webpage and displays the result in a popup.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
 }

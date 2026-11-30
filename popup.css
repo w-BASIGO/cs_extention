@@ -32,22 +32,98 @@ body {
     display: none;
     padding: 12px;
 }
+
 label,
-textarea{
-    font-size: 0.8rem
+textarea {
+    font-size: 0.8rem;
 }
-textarea{
+
+textarea {
     padding: 10px;
-    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
     line-height: 1.5;
     display: block;
 }
 
-label{
+label {
     display: block;
     margin-bottom: 5px;
-
 }
-#c_number{
-    font-size: 0.8rem
+
+.add-row {
+    display: flex;
+    gap: 4px;
+}
+
+.add-row input[type="text"] {
+    flex: 2;
+}
+
+.add-row input[type="number"] {
+    flex: 1;
+    width: 60px;
+}
+
+.error {
+    color: red;
+    font-size: 0.8rem;
+    margin: 4px 0;
+}
+
+.section-box {
+    border: 1px solid #ccc;
+    padding: 8px;
+    margin-top: 8px;
+}
+
+.section-header {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 6px;
+}
+
+.section-header .name-input {
+    flex: 2;
+}
+
+.section-header .limit-input {
+    width: 60px;
+}
+
+.section-box.red {
+    background-color: #ffcdd2;
+}
+
+.section-box.yellow {
+    background-color: #fff9c4;
+}
+
+.section-box.blue {
+    background-color: #bbdefb;
+}
+
+.section-box.teal {
+    background-color: #b2dfdb;
+}
+
+.section-box.green {
+    background-color: #c8e6c9;
+}
+.counter {
+    margin: 4px 0 0 0;
+    font-size: 0.85rem;
+}
+
+#total {
+    font-weight: bold;
+}
+
+#warnings li {
+    margin-top: 6px;
+    font-size: 0.85rem;
+}
+
+#warnings button {
+    margin-left: 8px;
 }
