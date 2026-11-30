@@ -32,3 +32,22 @@ body {
     display: none;
     padding: 12px;
 }
+label,
+textarea{
+    font-size: 0.8rem
+}
+textarea{
+    padding: 10px;
+    max-width: 100%;
+    line-height: 1.5;
+    display: block;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+
+}
+#c_number{
+    font-size: 0.8rem
+}

@@ -13,13 +13,25 @@ function openTab(evt, tabName) {
     evt.currentTarget.classList.add("active");
 }
 
+function check_text() {
+    var tocheck = document.getElementById("text1")
+    const words = tocheck.value.trim();
+    let count = 0;
+    if (words != ""){
+        count = words.split(/\s+/).length;
+    }
+    document.getElementById("c_result").textContent="Word Count: "+count;
+}
+
 document.querySelectorAll(".tablinks").forEach(
     function (btn) {
         btn.addEventListener("click",
         function(evt){
             openTab(evt, btn.dataset.tab);
         });
-    };
+    }
 );
+
+document.getElementById("c_button").addEventListener("click", check_text);
 document.getElementById("defaultOpen").click();
 
